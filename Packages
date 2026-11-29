@@ -2180,6 +2180,40 @@ Description: 终端cd 图片目录，回车，gifmake，回车，可获得一张
 Author: crctdd
 Name: GIFMake
 
+Package: com.crctdd.ios27animation
+Version: 0.0.9
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: ./debs/com.crctdd.ios27animation_0.0.9_iphoneos-arm64e.deb
+Size: 39480
+MD5sum: 9aeb79c629144ceb7bf3f3b5557c65b3
+SHA1: 5ecc88043f45f0559d66267362f1074eec08255c
+SHA256: a623f2058e8a988e61c29189653162c157e702954f53e7c6ebbfdda0647fe60b
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
+Package: com.crctdd.ios27animation
+Version: 0.0.9
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: ./debs/com.crctdd.ios27animation_0.0.9_iphoneos-arm64.deb
+Size: 39624
+MD5sum: ede1433ef3bb63c9ce2df8e39ba03b4e
+SHA1: 7ab30fc5f9ffa2471a77ad93b43d5bea5e21fd0a
+SHA256: 93bc7d926059eb861f1fb472bfd89be75862d718b0891b330e5bded508e91e8c
+Section: Tweaks
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: iOS27 Animation
+
 Package: com.crctdd.memtrim
 Version: 0.0.1
 Architecture: iphoneos-arm64e
