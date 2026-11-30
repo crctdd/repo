@@ -1822,6 +1822,38 @@ Description: 长按桌面电话/信息图标可快速清除记录，无设置项
 Author: crctdd
 Name: 快速清除通话短信记录
 
+Package: com.crctdd.device-privacy
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.device-privacy_0.0.1_iphoneos-arm64e.deb
+Size: 17960
+MD5sum: c1a49f3c367a003b4f0be27dc776b05c
+SHA1: 719927f9ed18bf71b7d0a488ed17b3c58d9f3279
+SHA256: 4e3c0936e54e73559d21fc85a6e5a97f3fab30e4fa35206e2f6c58e6864b8592
+Section: Tweaks
+Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网地址 / 蓝牙 / IMEI / ICCID，单击条目恢复显示；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Device Privacy
+
+Package: com.crctdd.device-privacy
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.device-privacy_0.0.1_iphoneos-arm64.deb
+Size: 18016
+MD5sum: d757f46baa5853b48fa84c3e68fa5542
+SHA1: e0a4cc57eb1b7cf95d44f2fabe148af7fec99e9f
+SHA256: da9abe6391f6adfabbded72dc25dd634e3314e91a8c8c81b1334c6574012c83f
+Section: Tweaks
+Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网地址 / 蓝牙 / IMEI / ICCID，单击条目恢复显示；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Device Privacy
+
 Package: com.crctdd.disablecallpop
 Version: 0.0.1
 Architecture: iphoneos-arm64e
