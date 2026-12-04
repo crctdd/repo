@@ -4016,6 +4016,38 @@ Description: Select NR bands and view live serving status in Control Center
 Author: doimty
 Name: NR Manager
 
+Package: com.doimty.nrmanager
+Version: 2.0.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1152
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.doimty.nrmanager_2.0.6_iphoneos-arm64e.deb
+Size: 181464
+MD5sum: ac1ff7680c3bb820b873bcd9d809d586
+SHA1: efff59da5845c6fb6282757a80e3b123334408af
+SHA256: fe1d1ab79dad995c4bc4bd4317ce3075f3bd999034c1c5c996c3823fe08dd794
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.6
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1136
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.doimty.nrmanager_2.0.6_iphoneos-arm64.deb
+Size: 176996
+MD5sum: cf5ca4822c2e1d41a891a63275854549
+SHA1: c4636dbceeb745f44b7e6ec50354ecd0ac17a682
+SHA256: d22538227b9b3c44b069d587fc57fa6800a52a526ee47b1992b844f3cbff3b7d
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
 Package: com.doimty.promotion
 Version: 1.0.11
 Architecture: iphoneos-arm64e
@@ -4052,6 +4084,23 @@ Name: ProMotion 120Hz
 
 Package: com.doimty.promotion
 Version: 1.0.14-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 236
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/com.doimty.promotion_1.0.14-1_iphoneos-arm64.deb
+Size: 27900
+MD5sum: f1785e4cd8c3cb23b9bd2930c3163901
+SHA1: d7938042544ac91bc6cf5140f3cb671cf11c873e
+SHA256: 60ba8d1f216b55f4e7ae9592ec3f5faa62a0cf40fb445696d083fd42876f5b63
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.14-1
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 108
@@ -4065,6 +4114,41 @@ SHA256: b96bfa462178b034897400cec04cdbd334a27453f8582f6738de0dc6e7c741ff
 Section: Tweaks
 Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
 Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.15-1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 112
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64e.deb
+Size: 22680
+MD5sum: 425f2c1c4a1c08e28afc27c655087094
+SHA1: f2b43df75ebeddfb836b81ca905e6e40efb2b6dc
+SHA256: aeae08028cc92ff437cfd40079bd006e88a47e24b617831215ca2da086f8dfed
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.15-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 240
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64.deb
+Size: 32368
+MD5sum: 9c3344ffbd898ffa4fc3e55c1a9228b2
+SHA1: a51341b5d5fe0025947e29df16af83aba76a25d2
+SHA256: f2ffc199dcabebbaca5b82537e5ff1edf133e6a033813c334d016ef2de25d950
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
 Author: doimty
 Name: ProMotion 120Hz
 
