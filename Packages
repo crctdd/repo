@@ -1758,6 +1758,38 @@ Description: Choicy白名单 (支持iOS 15-17 roothide)
 Author: crctdd
 Name: Choicy-Whitelist
 
+Package: com.crctdd.compass-hook
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 296
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64e.deb
+Size: 68616
+MD5sum: 87e2bd1f9d21c4295a43fe159b6d8401
+SHA1: bd08641d2e645117030df94680df7b02c518c02b
+SHA256: a052e99e4a53b373f2ae4f77da8d212bea99f96b399c51fc5cd4f193cb0ffc53
+Section: Tweaks
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Author: crctdd
+Name: compass-hook
+
+Package: com.crctdd.compass-hook
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 296
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64.deb
+Size: 68694
+MD5sum: 06492b7141cc3d938741ffb8e04c9479
+SHA1: a979705d314c71def273d8302c950ce7c389496c
+SHA256: 51d46847356e406900ec5bca0592e8a548e46b524855dd61c67cc50b4e7712dc
+Section: Tweaks
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Author: crctdd
+Name: compass-hook
+
 Package: com.crctdd.cranedd
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2615,6 +2647,44 @@ Description: 获取当前页面的视频并下载，仅Safari浏览器可用；�
  ↓使用以下URL Scheme触发↓\
  \
  pyvideo://video-downloader
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.6
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 6532
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.6_iphoneos-arm64.deb
+Size: 2887004
+MD5sum: c2873e67ba0e69b7990328e293ab6fe9
+SHA1: c75c2e9ac143711144bff76215b86edc74375193
+SHA256: 839ff2b810ff143224893c8003cec9bc8abac7fe1f0231794a1b9d44be602398
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.6
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.6_iphoneos-arm64e.deb
+Size: 2882818
+MD5sum: 779baafaba0e1ea73c4664bcfe9c912b
+SHA1: 402a18e19c984c0b3949fb0435de1fe6a83d87a3
+SHA256: 88c1a9f3ebf8450a17ebcbd6677c509d604375a9c3cac288dbb7d65dd9b7c161
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
 Author: crctdd
 Name: PyVideo
 
@@ -11253,6 +11323,44 @@ SHA256: cfb4588257119629e7ddab3dd9882a4472b76361b087ae9b171f74f31dd6b6db
 Description: AutoScroll scroll behavior tweak for RootHide.
 Author: Tsangbaby
 Name: AutoScroll
+
+Package: com.tsangbaby.pp
+Version: 1.1.7
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/com.tsangbaby.pp_1.1.7_iphoneos-arm64.deb
+Size: 107114
+MD5sum: 5e8a8315d19aecdb1cf3f820cd1a1c5a
+SHA1: 1659b76298202a6393df2d87bf9a0c07ab0f3da4
+SHA256: 584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: com.tsangbaby.pp
+Version: 1.1.7
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/com.tsangbaby.pp_1.1.7_iphoneos-arm64e.deb
+Size: 105512
+MD5sum: f9a13eacf0b714a3ba76b5263ee5f6b7
+SHA1: fb5a1d4d5d2e13d9933746c4372daa68d7ee2d9d
+SHA256: cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
 
 Package: com.tsangbaby.pulloverx
 Version: 1.5.0-1
