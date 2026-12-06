@@ -2643,32 +2643,32 @@ Author: crctdd
 Name: 系统相册视频进度条
 
 Package: com.crctdd.nctapclear
-Version: 0.0.1
-Architecture: iphoneos-arm64
+Version: 0.0.2
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 172
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.nctapclear_0.0.1_iphoneos-arm64.deb
-Size: 13484
-MD5sum: 2ecd8574cb8b5c1b0f11c4e64fa56415
-SHA1: 819bf34eb9a10c61c39453d98314fd2163df0208
-SHA256: c6b36ceaebf2d8be2229ac81f373704052593cbdfbf8fdbd6a2be745a32de6a6
+Filename: ./debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64e.deb
+Size: 15938
+MD5sum: 142bcdcd2455df822aedc7b1625f1d46
+SHA1: 802ced8741564ab9bb0e4c71753a3318ebe8293d
+SHA256: 32c7fc9ba8519de638404983e94b05d50f0423d45fb7ba34a998ddc1358db211
 Section: Tweaks
 Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: NCTapClear
 
 Package: com.crctdd.nctapclear
-Version: 0.0.1
-Architecture: iphoneos-arm64e
+Version: 0.0.2
+Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 172
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.nctapclear_0.0.1_iphoneos-arm64e.deb
-Size: 13374
-MD5sum: 49b7cfec4622a4e8dbc4c632ef13bd51
-SHA1: 955bdc2d2d65c1141f27de78a7df2ac4076fb3a9
-SHA256: f96c944247809e51d091b2b034917d666868df9a61fa732cbedeb96bd184ce89
+Filename: ./debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64.deb
+Size: 16050
+MD5sum: d2e1f9b35859ea912d55175e944e32c9
+SHA1: effd3df6ccbe531a6603abf50f8a279af091423c
+SHA256: f8a1716a0767c77ecb44b5786e38680736f58ae17f36676fb760927c2e9d3012
 Section: Tweaks
 Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
 Author: crctdd
