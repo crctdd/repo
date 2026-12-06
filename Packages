@@ -4156,6 +4156,44 @@ Tag: supports::roothide
 Author: doimty
 Name: Fix Repair System Power
 
+Package: com.doimty.insulation
+Version: 0.1.43.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64.deb
+Size: 89142
+MD5sum: 5e023e2ea19c0f4d9e98341a781cc6a9
+SHA1: d78c908b4d7f43f64d3c7bd21a37cba07e30585e
+SHA256: 6fb39055defb001f58f24b780bfd30976e87c90a3aea3ebd9e1d57344b76bc88
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64e.deb
+Size: 87180
+MD5sum: 290e936b63072a47f916f8a6fbdac2b1
+SHA1: 294378e91975d5b9e3d72aad1894a87cb1b19fad
+SHA256: 0f91cecc05b7d80e9e7ac6bf50f0cbba05d81640d4b3400c3ff58bda02922a29
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.nrmanager
 Version: 1.6.6
 Architecture: iphoneos-arm64
