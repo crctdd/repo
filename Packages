@@ -1856,6 +1856,40 @@ Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15
 Author: crctdd
 Name: DasX
 
+Package: com.crctdd.dasx
+Version: 0.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: ./debs/com.crctdd.dasx_0.0.5_iphoneos-arm64e.deb
+Size: 6700
+MD5sum: a6e15d515c98aec87c498287626f654c
+SHA1: 703566172416323654df3c31344e350d23e5b009
+SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
+Section: Tweaks
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: DasX
+
+Package: com.crctdd.dasx
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: ./debs/com.crctdd.dasx_0.0.5_iphoneos-arm64.deb
+Size: 6756
+MD5sum: 2126a27cb7cb039ad51438e420acc763
+SHA1: facbdc868ef150fe7149b86c8b80174645d504de
+SHA256: cb868151f8f0453dd3ec765189e420bbe1bd453579f614969ef35d4dbcfd5017
+Section: Tweaks
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: DasX
+
 Package: com.crctdd.deleterecords
 Version: 0.0.1
 Architecture: iphoneos-arm64
