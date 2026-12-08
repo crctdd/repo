@@ -4292,6 +4292,44 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.insulation
+Version: 0.1.43.5
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 920
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64.deb
+Size: 107020
+MD5sum: dbf6991ab6dc1637e8c27f6dc2dd99e8
+SHA1: b3bca6f2f1bc4e725b9f97e60bee41bb87ed36c1
+SHA256: dd3fbf44cfdf1702c1cdef7b90a06ae02af25dfb92e43e2a8535f5ab31f9dd9a
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.5
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64e.deb
+Size: 104198
+MD5sum: ca70dab0aeb23cd3847444a627b14a2e
+SHA1: 9c90e169091510c91dff9c6bdd370cb5a363c45a
+SHA256: a430d32cbddcad8e0c3a55f4dd4af425207cc78c8c913c3b9fdbce592cff95e7
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.nrmanager
 Version: 1.6.6
 Architecture: iphoneos-arm64
@@ -4383,6 +4421,38 @@ Size: 176996
 MD5sum: cf5ca4822c2e1d41a891a63275854549
 SHA1: c4636dbceeb745f44b7e6ec50354ecd0ac17a682
 SHA256: d22538227b9b3c44b069d587fc57fa6800a52a526ee47b1992b844f3cbff3b7d
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.9
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.doimty.nrmanager_2.0.9_iphoneos-arm64e.deb
+Size: 236718
+MD5sum: e42e612d051174566d71b54d09c8daac
+SHA1: 361a9102e58bc9df4f3b3e9a7fb24053b3bc01e6
+SHA256: 05a7401eca9340c599b6bc2d0a9ea4565eccfc22d291efa47f25846aca0c692f
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
+Author: doimty
+Name: NR Manager
+
+Package: com.doimty.nrmanager
+Version: 2.0.9
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.doimty.nrmanager_2.0.9_iphoneos-arm64.deb
+Size: 229066
+MD5sum: 27b78d2dd9eb858ccd664a1cb3136710
+SHA1: 496767cd4b0cbe2a0975a87ee3d93c8b9f4866e3
+SHA256: e2d8016c070771e6daf290be2cb44675f46d2620662eb86a2e8f0e04d1fb6b31
 Section: Control Center (Modules)
 Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
 Author: doimty
