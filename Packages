@@ -4284,6 +4284,38 @@ Description: Keeps Wi-Fi connected while locked and shows weak networks (below -
 Author: doimty
 Name: Fiona
 
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-4_iphoneos-arm64e.deb
+Size: 5096
+MD5sum: 1d14408d1f5969d4bc1c18a17d985de1
+SHA1: 82ecd8d602a4e8e076ccf16bba1c3de5802aac49
+SHA256: 29d0bca9e53e56120f82c64319d2d406d93d264c89c555e8713d0c6c6122d8ed
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-4_iphoneos-arm64.deb
+Size: 5158
+MD5sum: 7af5500a0720280e705d3574eb18ce3a
+SHA1: 48e435b6dfb96e0f1d89b26ce597310af78ec139
+SHA256: 3a6040ced9b060fc753568b6925b1f158ad40fb5b0cbd57f22f93e784113b7e6
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
 Package: com.doimty.fixrepairsystempower
 Version: 0.0.8
 Architecture: iphoneos-arm64e
@@ -12528,6 +12560,24 @@ Description: Optional process and tweak configuration for libhooker on RootHide 
  This product includes software developed by CoolStar.
  Licensed for the Procursus bootstrap only.
 Author: CoolStar
+Name: libhooker Configurator
+
+Package: org.coolstar.libhooker-configurator
+Version: 1.5.9.3
+Architecture: iphoneos-arm64e
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: ./debs/org.coolstar.libhooker-configurator_1.5.9.3_iphoneos-arm64e.deb
+Size: 436260
+MD5sum: 8ac273de515c674e56cc1f0b8b2b77d1
+SHA1: 584e19a78264dd76924b3ef53057170975ffdfa4
+SHA256: 19660cbf21d263252472a01f5e2c74be2affb2379fcf7e5315ff81e851f3baa3
+Section: Tweaks
+Priority: optional
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 Name: libhooker Configurator
 
 Package: re.frida.server
