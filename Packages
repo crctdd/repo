@@ -3961,6 +3961,38 @@ Description: 终端切换Surge流量模式并附带控制中心组件。终端�
 Author: RrrankkK
 Name: SurgeCTL
 
+Package: com.crctdd.tailscale-zh
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.crctdd.tailscale-zh_0.0.1_iphoneos-arm64.deb
+Size: 79132
+MD5sum: 033a70b567f7e611f842690249954df3
+SHA1: 9495db7da2d26d19e809b81972ac776d9beec090
+SHA256: db482df04a8cf653029e180cfa64a83185c38cf8efff432e4e992ca1436f8428
+Section: Tweaks
+Description: Tailscale简体中文补丁
+Author: crctdd
+Name: Tailscale-zh
+
+Package: com.crctdd.tailscale-zh
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 300
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.crctdd.tailscale-zh_0.0.1_iphoneos-arm64e.deb
+Size: 79042
+MD5sum: 7e94c24cd53f7872b63540801f5a2b91
+SHA1: 6d451c6b6be8fe2d4aae630f58965ecf2d6b8214
+SHA256: 24c3eba7ee06fd4dc1424f8e78de5c677cb7073217a1ac2e7a5c7847669f229b
+Section: Tweaks
+Description: Tailscale简体中文补丁
+Author: crctdd
+Name: Tailscale-zh
+
 Package: com.crctdd.tailscaleactive
 Version: 0.0.2
 Architecture: iphoneos-arm64e
