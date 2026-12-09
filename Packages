@@ -1651,6 +1651,24 @@ Author: crctdd
 Name: Choicy-Whitelist
 
 Package: com.crctdd.choicy-whitelist
+Version: 1.5.4-13
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1388
+Depends: mobilesubstrate, com.opa334.altlist (>= 1.0.4), preferenceloader
+Conflicts: com.opa334.choicy, com.crctdd.choicy-patch
+Replaces: com.opa334.choicy, com.crctdd.choicy-patch
+Filename: ./debs/com.crctdd.choicy-whitelist_1.5.4-13_iphoneos-arm64e.deb
+Size: 220998
+MD5sum: e84b4ab880719f54878952fb9c5e4b0d
+SHA1: c464d8795b10c6751f1e8f54c11e396c41c16701
+SHA256: 2a35b0386fe1f7f806c68d4a27e1ac59000c00dd16e7ee137780f4fe0746ee2a
+Section: Tweaks
+Description: Choicy白名单 (支持iOS 15-17 roothide)
+Author: crctdd
+Name: Choicy-Whitelist
+
+Package: com.crctdd.choicy-whitelist
 Version: 1.5.4-4
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
