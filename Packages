@@ -4476,6 +4476,44 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64e.deb
+Size: 104898
+MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
+SHA1: ad02828231f924ee5120a516347e4e277023d80e
+SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 936
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64.deb
+Size: 107212
+MD5sum: 6c8d6537cf8a403d295f33913ae2bcb9
+SHA1: 1b593521eb173bfcd988ff1115270732462e7a0a
+SHA256: 7e1c96bb88da17082bd10542456db4f06169cefefa1058b7f631715a6e1484bd
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.nrmanager
 Version: 1.6.6
 Architecture: iphoneos-arm64
@@ -11176,6 +11214,23 @@ Section: Tweaks
 Description: 最终版Stheno分屏 (免费)
 Author: Crassna
 Name: Stheno (最终版)
+
+Package: com.opa334.choicy
+Version: 1.5.4
+Architecture: iphoneos-arm64e
+Maintainer: opa334 <opa334@protonmail.com>
+Installed-Size: 1104
+Depends: mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader
+Filename: ./debs/com.opa334.choicy_1.5.4_iphoneos-arm64e.deb
+Size: 162750
+MD5sum: 43d59e200ea8effd088f2d78925adfa9
+SHA1: d1c2e3c5b4ea6c123dbd42fbfa8e7b4bf98fe65a
+SHA256: adc5b9e75ad86a1dd37da04a65188ac9e02b72701ba35b90e0111e61bd2ec54b
+Section: Tweaks
+Description: Advanced Tweak Configuration!
+Author: opa334 <opa334@protonmail.com>
+Depiction: https://opa334.github.io/depic/Choicy/index.html
+Name: Choicy
 
 Package: com.opa334.crane
 Version: 1.3.17-2
