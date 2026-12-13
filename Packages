@@ -2870,6 +2870,44 @@ Description: 获取浏览器当前页面的视频并下载，Safari / Reynard �
 Author: crctdd
 Name: PyVideo
 
+Package: com.crctdd.pyvideo
+Version: 0.0.7
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 6532
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64.deb
+Size: 2889360
+MD5sum: 2b4ec18f471473eac0339d965cd7350a
+SHA1: a8137cf524ff1021be04ad5b35fe4eb21b2fd930
+SHA256: 8f5c5aec9dd4dbd9021345871f1c95209ae18268b21ef0604f530bb00ad1cab9
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.7
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64e.deb
+Size: 2885236
+MD5sum: 041b99dbc11459fde2163084a170120b
+SHA1: bf466e61e2c8a9448603fe61d0d7a2d7bd619ce8
+SHA256: a6e6e3162acd83b412cd634507269ee41b3c120b1fb4ce49649dc6ca88124a83
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
 Package: com.crctdd.sbtrim
 Version: 0.0.15
 Architecture: iphoneos-arm64e
@@ -3073,6 +3111,38 @@ Size: 88592
 MD5sum: bc389e9f688101972bc208c2d3dcbeea
 SHA1: 01581e225f3c8f35c4065cc9615dd9293b8bada5
 SHA256: 2854dcf8ca2e5bc74878d059692a1225e4fa4b6fc5cc663b2ebe8ada739dcf82
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 684
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.3_iphoneos-arm64e.deb
+Size: 114200
+MD5sum: 74baade223c1ff4cc95b66c72c87721c
+SHA1: 3f168441f7778bd5e83c5e6af2b2780e07fb285d
+SHA256: a8b0960fd6c3f386d06f08c6e355ccd9907b301c392968bd1bc797962952f021
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 684
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.3_iphoneos-arm64.deb
+Size: 114346
+MD5sum: a6754254848807ce8444d3625721c4dd
+SHA1: 7a923d0c8385d3c6a3352ce9b40d0876ca2f933d
+SHA256: bba9f7881ee666fe414a822e3aaed15c9fbbf85ab7929f12591db203d4c8f206
 Section: Tweaks
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
