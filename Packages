@@ -11063,6 +11063,63 @@ Description: 重构简化代码，微信聊天左滑引用消息，无设置页�
 Author: vita
 Name: WCHook (微信左滑引用)
 
+Package: com.witchan.ios-mcp
+Version: 1.2.8
+Architecture: iphoneos-arm
+Maintainer: witchan
+Installed-Size: 40864
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.witchan.iphone-mcp
+Replaces: com.witchan.iphone-mcp
+Provides: com.witchan.iphone-mcp
+Filename: ./debs/com.witchan.ios-mcp_1.2.8_iphoneos-arm.deb
+Size: 23650134
+MD5sum: 074533df2efdd63243f4761ec58e9ac0
+SHA1: 40b50ce07cc5e7620303c32570e1633fd3456078
+SHA256: fa6bcf28f52f8648e2821ef07bb667f43be13a4c942dcb0995372cde90e1acab
+Section: Tweaks
+Description: MCP server for AI-driven iOS device control. Supports HID buttons, touch, screenshots, clipboard, app management, accessibility tree, and text input.
+Author: witchan
+Name: iOS MCP
+
+Package: com.witchan.ios-mcp
+Version: 1.2.8
+Architecture: iphoneos-arm64
+Maintainer: witchan
+Installed-Size: 40784
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.witchan.iphone-mcp
+Replaces: com.witchan.iphone-mcp
+Provides: com.witchan.iphone-mcp
+Filename: ./debs/com.witchan.ios-mcp_1.2.8_iphoneos-arm64.deb
+Size: 23614498
+MD5sum: 922f6cf47ee1f6f94681c0f28d9cd9cd
+SHA1: 557381d88e78b53e06a41cc743ae20ae82a15995
+SHA256: 2b1321c8b2723ae2bf0bfa15425f800275651d34a67f6b4d4d25c2c670aae336
+Section: Tweaks
+Description: MCP server for AI-driven iOS device control. Supports HID buttons, touch, screenshots, clipboard, app management, accessibility tree, and text input.
+Author: witchan
+Name: iOS MCP
+
+Package: com.witchan.ios-mcp
+Version: 1.2.8
+Architecture: iphoneos-arm64e
+Maintainer: witchan
+Installed-Size: 40804
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.witchan.iphone-mcp
+Replaces: com.witchan.iphone-mcp
+Provides: com.witchan.iphone-mcp
+Filename: ./debs/com.witchan.ios-mcp_1.2.8_iphoneos-arm64e.deb
+Size: 23636120
+MD5sum: 9f5a0ced87d586efa0db0eb582ba7c97
+SHA1: 3fc3500b27742e10835674bec8528bd7bc7c645a
+SHA256: e5a99328f6454f070460204c807e0bc39a18d44426473df16157377de8ac2e30
+Section: Tweaks
+Description: MCP server for AI-driven iOS device control. Supports HID buttons, touch, screenshots, clipboard, app management, accessibility tree, and text input.
+Author: witchan
+Name: iOS MCP (RootHide)
+
 Package: com.wkk.ccdnd
 Version: 1.0
 Architecture: iphoneos-arm64e
