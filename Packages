@@ -294,6 +294,40 @@ Author: 来了老弟
 Icon: file:///var/jb/Library/PreferenceBundles/Kbllldprefs.bundle/icons-llld/KbTool.png
 Name: PTools(keyboard)
 
+Package: cn.llld.ql
+Version: 1.3.12
+Architecture: iphoneos-arm64e
+Maintainer: 来了老弟
+Installed-Size: 860
+Depends: firmware (>= 14.0)
+Filename: ./debs/cn.llld.ql_1.3.12_iphoneos-arm64e.deb
+Size: 380542
+MD5sum: 250c89c0bcceb10561a2382976509549
+SHA1: 2fff7a1c9ab473a496f87d497ba2f93a0216bde7
+SHA256: cf430fe56f936d46ef37c74bd0340f79fb287952de9876c21651a63a9f280317
+Section: System
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+Tag: purpose::uikit, compatible::ios14
+Author: 来了老弟
+Name: QL 清理
+
+Package: cn.llld.ql
+Version: 1.3.12
+Architecture: iphoneos-arm64
+Maintainer: 来了老弟
+Installed-Size: 1504
+Depends: firmware (>= 14.0)
+Filename: ./debs/cn.llld.ql_1.3.12_iphoneos-arm64.deb
+Size: 470072
+MD5sum: 94cad6e9504ff2d8f1fc78d74d0ff549
+SHA1: c7e24fc5e13c5e1df330ad2686b9bd01b477bbe9
+SHA256: fc17a8a9698d9de954977944023b750eb09396170a5f058e5937632c47233338
+Section: System
+Description: 越狱 iOS 桌面清理工具：扫描 App 缓存与临时文件、按应用单独清理、明细左滑清理缓存/临时、可跳过后缀、清理短信与 Safari 书签、系统垃圾（系统缓存/相册缩略图/日志/残留数据）
+Tag: purpose::uikit, compatible::ios14
+Author: 来了老弟
+Name: QL 清理
+
 Package: cn.llld.qsyy
 Version: 2.3.1-3
 Architecture: iphoneos-arm64e
@@ -1646,6 +1680,40 @@ Description: 让系统指南针重新显示经纬度和海拔，并增加精度�
 Author: crctdd
 Name: compass-hook
 
+Package: com.crctdd.crane-switch
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
+Conflicts: com.crctdd.cranedd
+Filename: ./debs/com.crctdd.crane-switch_0.0.1_iphoneos-arm64e.deb
+Size: 27858
+MD5sum: c9cc2cf98c517495a5f92e32742e806a
+SHA1: c2e77f354717a41272da8b5205058ca693e36bbc
+SHA256: c1930d859ca5267edbbfaf0a2b685c14dc1a2f67c8c2a82d6e92f134be5fe2f9
+Section: Tweaks
+Description: 上拉 / 下拉 应用图标打开Crane切换面板，无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Crane Switch
+
+Package: com.crctdd.crane-switch
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.crane
+Conflicts: com.crctdd.cranedd
+Filename: ./debs/com.crctdd.crane-switch_0.0.1_iphoneos-arm64.deb
+Size: 27692
+MD5sum: 5abbfa27657d23e17c0dff2beb7b32ed
+SHA1: 7026dfb6299f641ca617612d3c80680ff6fcbedf
+SHA256: 61e869ba5abddd5652794081405ab09281bf8bca0f07fdc49c60bf60c9359feb
+Section: Tweaks
+Description: 上拉 / 下拉 应用图标打开Crane切换面板，无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Crane Switch
+
 Package: com.crctdd.cranedd
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2619,6 +2687,38 @@ Size: 114346
 MD5sum: a6754254848807ce8444d3625721c4dd
 SHA1: 7a923d0c8385d3c6a3352ce9b40d0876ca2f933d
 SHA256: bba9f7881ee666fe414a822e3aaed15c9fbbf85ab7929f12591db203d4c8f206
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 856
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.7_iphoneos-arm64e.deb
+Size: 155030
+MD5sum: 6e8f5a2e5ce65a8b0783d5ecfe2859a0
+SHA1: a8a7af839d49fce821772b61f9994db617a513c0
+SHA256: 2e794699572dbfa05967ff7f41db35b677ab3a0341c3e8b7069bac7e64920d61
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 840
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.7_iphoneos-arm64.deb
+Size: 154136
+MD5sum: 12c513e6678fb264a2b03d9c498f10df
+SHA1: d22e3bfbdc9de7fc5195744288d84a6f2eba7abd
+SHA256: 06d79c390c1a8f3d146ab747244068a625ea8cdaf8767b9290bc04f61fbb9e8d
 Section: Tweaks
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
