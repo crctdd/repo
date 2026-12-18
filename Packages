@@ -2300,6 +2300,38 @@ Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
 
+Package: com.crctdd.kbyj1
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.kbyj1_0.0.1_iphoneos-arm64.deb
+Size: 3232
+MD5sum: 5db409b79bf6593ba06387ab57d05e20
+SHA1: ed0bd79dd3bc3fc50caabb304b430f25a44fe14f
+SHA256: 20e4208009cd473f61dfee14cf87a10ba1e8d2c5a0bbc67942d05c1b9c8aa14f
+Section: Tweaks
+Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 系统键盘圆角
+
+Package: com.crctdd.kbyj1
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.kbyj1_0.0.1_iphoneos-arm64e.deb
+Size: 3162
+MD5sum: fc7ea77bece7a5e079c7de2476bc5925
+SHA1: ed2314e62a3d6cb1024d0043f5c45e889187a05b
+SHA256: b1766b0991636b434c01a82059b5e95452749f0dc896e21e29fb2fa25d220907
+Section: Tweaks
+Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 系统键盘圆角
+
 Package: com.crctdd.memtrim
 Version: 0.1.3
 Architecture: iphoneos-arm64e
