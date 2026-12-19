@@ -2100,6 +2100,38 @@ Description: 跟灵动岛说再见！禁用部分上岛行为；无设置项。(
 Author: crctdd
 Name: Disable Dynamic Island
 
+Package: com.crctdd.dockdaoying
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64e.deb
+Size: 7174
+MD5sum: dacc6518d930f8493738e69fc36cc843
+SHA1: c98abc356067d5013497486d519e76c0067a76a3
+SHA256: aadb2054ffe6af24ef908bba65346f9e977b7497aa9800f4a40f9c86265e4e1f
+Section: Tweaks
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 桌面底栏倒影
+
+Package: com.crctdd.dockdaoying
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64.deb
+Size: 7222
+MD5sum: c3f09a49f372aa5436dcdfcb0aa10f1b
+SHA1: 9ccfadf181a70ee5e82cebc2cf29513bac482dba
+SHA256: 3ab03e2e3f27ad002d19b7586fe671724d06a922158f316d6155bc3cdf8a28be
+Section: Tweaks
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 桌面底栏倒影
+
 Package: com.crctdd.fileenhan
 Version: 0.0.1
 Architecture: iphoneos-arm64e
@@ -2299,6 +2331,38 @@ Section: Tweaks
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
+
+Package: com.crctdd.jyfypbj
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64.deb
+Size: 6462
+MD5sum: 8bdee9271dc47da193773807d52266c7
+SHA1: c60c97906326cf258209d740a2677f0b37cdbd9b
+SHA256: 9692f9e63123996966a98693b5f9a6c262cfcf5bd4e15cd966dee1a7c076667e
+Section: Tweaks
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 禁用负一屏编辑
+
+Package: com.crctdd.jyfypbj
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64e.deb
+Size: 6398
+MD5sum: 8370014843a47db7701bfe236112e153
+SHA1: a88f9af4de047ce6132995e8df8803251febde6f
+SHA256: bc3290f03eafb765772a6f058deab06ba793621184ae5a082aba199000a8c863
+Section: Tweaks
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 禁用负一屏编辑
 
 Package: com.crctdd.kbyj1
 Version: 0.0.1
