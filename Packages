@@ -1550,6 +1550,39 @@ Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开�
 Author: Charlie Leung
 Name: TrollOpen
 
+Package: com.crctdd.audioboost
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64.deb
+Size: 236366
+MD5sum: e76ed5a18ee929c8e15e8c72a3e76a65
+SHA1: 77826eae0caeace45bd22da18523477ba1554e6e
+SHA256: f26a96422f65b22c08a72afb82d12816ba3e1b38acb469bac3c0c714b8b0c182
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
+Package: com.crctdd.audioboost
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64e.deb
+Size: 236226
+MD5sum: fe257f58ade71c9f20eddc4b17e8152a
+SHA1: be86f37c3e4f9d27bb69954b52abca97d83eebdb
+SHA256: 92afc0d794367d338fc85385a384801f85b9479fbaa0bb20ba3d999efc2bd130
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Name: AudioBoost
+
 Package: com.crctdd.autocopyverify
 Version: 0.0.3
 Architecture: iphoneos-arm64e
