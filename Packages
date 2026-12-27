@@ -3126,6 +3126,38 @@ Description: 通过悬浮触发点，将点击映射到指定位置，内置多�
 Author: crctdd
 Name: TapLink
 
+Package: com.crctdd.zdsqhzh-ferry
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.zdsqhzh-ferry_0.0.1_iphoneos-arm64.deb
+Size: 11350
+MD5sum: 6ad342aed476def1c0a7cdff496ee553
+SHA1: b1a2c4f7fa05aa74c6df83e206868edc210326cf
+SHA256: 699869a6d1b025fbc7f5a13cfd49b3668c253086fe55b538b02de9f78d61b4b2
+Section: Tweaks
+Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App不显示把手弹出动画。(支持iOS 15-17)
+Author: crctdd
+Name: 自动收起画中画 (Ferry)
+
+Package: com.crctdd.zdsqhzh-ferry
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.zdsqhzh-ferry_0.0.1_iphoneos-arm64e.deb
+Size: 11254
+MD5sum: b2d9455bbb4c942389f8f6b041c40a64
+SHA1: c074a3d52e17b4c5cd59b4e8356dff7ae662748f
+SHA256: 4f6a3b65a0a171dc31125714a763b00a36d91dc191768d88d6b92b7bb3df5fd2
+Section: Tweaks
+Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App不显示把手弹出动画。(支持iOS 15-17)
+Author: crctdd
+Name: 自动收起画中画 (Ferry)
+
 Package: com.cydiageek.shynotificationsapps
 Version: 1.0.0
 Architecture: iphoneos-arm64e
