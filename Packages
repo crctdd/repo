@@ -1583,6 +1583,39 @@ Tag: supports::roothide
 Author: crctdd
 Name: AudioBoost
 
+Package: com.crctdd.audioboost
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.3_iphoneos-arm64e.deb
+Size: 236672
+MD5sum: be94f29ea300d006db230218bcd7e622
+SHA1: cd60b2625e7724020623f284ce0733836672e696
+SHA256: 8d0c3a993d8d9a0b8c3fc29306e22abcd99f03384091611ff74d1f23a9e50e58
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Name: AudioBoost
+
+Package: com.crctdd.audioboost
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.3_iphoneos-arm64.deb
+Size: 236794
+MD5sum: db2e85363db7fa051ba52d62fcac33c5
+SHA1: e72608438a017237c900f6adabbc56a01a7ce0a6
+SHA256: 1f59bd57664efdce2f8d18d926346b729f2026f834bbc5aa3997e4605656c837
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
 Package: com.crctdd.autocopyverify
 Version: 0.0.3
 Architecture: iphoneos-arm64e
