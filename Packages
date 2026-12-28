@@ -2839,6 +2839,41 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
+Package: com.crctdd.siripromax
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64e.deb
+Size: 1221700
+MD5sum: 503d443b6f336053390e5fb50e7a3833
+SHA1: 1948bb4e7fd8d907f1e2bf935e96c0327b4f1724
+SHA256: e63e1749c874bf3ceb9d915603425231d1a5945f0861b4df97e03d1ea7c66526
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64.deb
+Size: 1219004
+MD5sum: f855b6145d361182f666177d8c61ab5a
+SHA1: dc141c18ce3dbf2023e944c05a1d87027bb27cf3
+SHA256: 306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
 Architecture: iphoneos-arm64e
@@ -3997,6 +4032,22 @@ Author: dayanch96 & ginsu
 Icon: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/refs/heads/main/Resources/icon.png
 Name: YTMusicUltimate (Lessica Fork)
 Sileodepiction: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/main/Resources/depiction.json
+
+Package: com.hang.adpicker
+Version: 1.0-1
+Architecture: iphoneos-arm64e
+Maintainer: 航
+Installed-Size: 240
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: ./debs/com.hang.adpicker_1.0-1_iphoneos-arm64e.deb
+Size: 22140
+MD5sum: 7f06cd9ab4ab946a7d58dbca7c0903b6
+SHA1: 62c6a1afa61c0459fa7dfe3fcd325c36a044c446
+SHA256: c45d1e220258a883e74eef194597358d6be44c7a68b67e9ed2100ce2619be369
+Section: Tweaks
+Description: 为隔空投送添加「打开方式」菜单。
+Author: 航
+Name: ADPicker
 
 Package: com.hang.noti
 Version: 1.0
