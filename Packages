@@ -4033,6 +4033,22 @@ Icon: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/refs/heads/main/
 Name: YTMusicUltimate (Lessica Fork)
 Sileodepiction: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/main/Resources/depiction.json
 
+Package: com.hang.adpicker
+Version: 1.0-3
+Architecture: iphoneos-arm64e
+Maintainer: 航
+Installed-Size: 272
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: ./debs/com.hang.adpicker_1.0-3_iphoneos-arm64e.deb
+Size: 25754
+MD5sum: babb3a37b277f62377c1849cbb00de2a
+SHA1: 2a5d6068c935be3d661bd70e12273c12c9a5a273
+SHA256: 3468e404fb747c99121b1ae37f82fd5b6902a7c178da492ef61d535a36e85fce
+Section: Tweaks
+Description: 为 iOS 17 的隔空投送添加「打开方式」菜单。
+Author: 航
+Name: ADPicker
+
 Package: com.hang.noti
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -4116,6 +4132,54 @@ Description: Pin apps with custom tweak configuration to the top in Choicy
 Author: huami
 Name: ChoicyConfigPin
 
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64.deb
+Size: 3078
+MD5sum: f32c0cb5bf0ab547672a206fd335e818
+SHA1: d0015870d21f087f20717691ab4739bdf4e8c080
+SHA256: a475c513c6e95e4f5d024eeebcc78fab4371d32d215a7fa098b42190a2e04dee
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm.deb
+Size: 3120
+MD5sum: 2b6c668ddbbb42da216d5889c161481b
+SHA1: 3d1140aa13db985cf25f38f87e490f71a79d144e
+SHA256: 249d00353f8cd1d63addaf7bc753a416c542d1a9e53e5bce9fe1d7f08b0f826b
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 3498
+MD5sum: 00351075687cd33f8572724eaaa15ab1
+SHA1: aa0a474c6d35781c3e0f73abc9d6c26940e8fd5b
+SHA256: e5554788213dcdf4f61cbff51818500a255e71b84b4379ae58a2a71fd737ae4b
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
 Package: com.icraze.keepmyjb
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -4148,6 +4212,54 @@ Section: Tweaks
 Description: 隐藏“设置-通用-软件更新” & “设置-通用-传输或还原iPhone-抹掉所有内容和设置”这两个窗口。插件无设置项，安装、注销立即生效。
 Author: iCraze
 Name: 隐藏系统更新窗口
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64e.deb
+Size: 3764
+MD5sum: 0bdd6eda5567c32bef80b913e064e900
+SHA1: 706d57f019a5b7400b1b09b9e89cd52e0660d512
+SHA256: 6b8b3ae4fcafa7b15d660908a0e3943cc7440526a66e4ff664acf63314c6e4cf
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64.deb
+Size: 3484
+MD5sum: b3da8fdbf1704b8744ea108148bed57b
+SHA1: 120b04f690b21d9c85584ea7c35627c5e2c744a9
+SHA256: 58cc920f479cb054350f02bf1ebffa702d9e22b33630cd0f0df40a37f2791d90
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
+
+Package: com.icraze.mobilebackupfix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm.deb
+Size: 3406
+MD5sum: e974cdb8c358649da40e452546e9940d
+SHA1: 8e13fa75f8c98321e514dabab2a59bd532780764
+SHA256: 2a6090a0094e488bb1f92af7f4653b856cbdbc8dcb378660d9e815176242081c
+Section: Tweaks
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
+Author: iCraze
+Name: MobileBackupFix
 
 Package: com.iosdump.airdrop
 Version: 0.0.1
