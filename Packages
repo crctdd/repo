@@ -2224,6 +2224,41 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
 Name: HideIsland
 
+Package: com.crctdd.hideisland
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 872
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: ./debs/com.crctdd.hideisland_0.0.2_iphoneos-arm64e.deb
+Size: 147160
+MD5sum: 1a084661ed8e6536dc12ac160735187d
+SHA1: c9cff6b338f8232dbe51c0d12f7deec00d31a963
+SHA256: c48761cd5027edd343955591dd02c4f591ca9e89eec2b8ef32eb44abc8e1bb55
+Section: Tweaks
+Description: 禁止上岛。(支持iOS 16-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
+Package: com.crctdd.hideisland
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 872
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: ./debs/com.crctdd.hideisland_0.0.2_iphoneos-arm64.deb
+Size: 147746
+MD5sum: 9c71621d50cd771ace8c4e8116fb8652
+SHA1: 78dec475600ed8c1076de37f553bce1c9f832617
+SHA256: 71d86e2c1658b362a05ae8f1eed9d97d5a5abc8993e05a6de845823c0ff3a088
+Section: Tweaks
+Description: 禁止上岛。(支持iOS 16-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
 Package: com.crctdd.invisinotif
 Version: 0.0.1
 Architecture: iphoneos-arm64
