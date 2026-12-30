@@ -2909,6 +2909,41 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64.deb
+Size: 1380252
+MD5sum: df20c9121d2ad0a25ce1b355e389d264
+SHA1: 8b7549e06b4c9d54bf093a5717ee7883c6e62999
+SHA256: a94381fdf31669517c76defefc37d2a3995189f2cb6ad897c2ae10bef0650333
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64e.deb
+Size: 1381900
+MD5sum: 1f7fd3634197c869c8d47173ee5c22c5
+SHA1: 5284dffede7a243097117e5e19fb45e358a75973
+SHA256: 33180d16a65de6061cc9cb5bd07ebcd6cab1d4e790570b649e7b9701e2f5cb3b
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
 Architecture: iphoneos-arm64e
@@ -4391,54 +4426,6 @@ Section: Tweaks
 Description: Remove iCloud ads from the Settings app
 Author: iCraze
 Name: NoSettingsAds
-
-Package: com.icraze.notitapdelay
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: iCraze
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.0_iphoneos-arm64e.deb
-Size: 3798
-MD5sum: cdf5522c5da8990d7b512de7c3a960e9
-SHA1: 48b641ecee2a105e451f2dd64b73506b8c188e16
-SHA256: 9262a9d7b3f2d63613f4c4601e9757fa4e1a86f2f2a23a97ee0ba53c284d8afc
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
-
-Package: com.icraze.notitapdelay
-Version: 1.2
-Architecture: iphoneos-arm
-Maintainer: iCraze
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm.deb
-Size: 3962
-MD5sum: 68f57f894fd93c95bb13fe81ac0bc6f0
-SHA1: e0e3e65b097d26bbf79b8ff8ee92faf16d390923
-SHA256: e185df6c2b8df7260180330bf30b3467e9d57af3cf7ef4c0d533b09dabcc6622
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
-
-Package: com.icraze.notitapdelay
-Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm64.deb
-Size: 4054
-MD5sum: fc5b31bd6c5e669eb415e4ad2ab6e831
-SHA1: f673757570264b7f22da574924f2dbc96825776f
-SHA256: c05817f5cbf2d19a13c1700fc3e003d809ff2d9d7b38619649e06b6486008c78
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
 
 Package: com.iosdump.airdrop
 Version: 0.0.1
@@ -8628,6 +8615,25 @@ SHA256: cfb4588257119629e7ddab3dd9882a4472b76361b087ae9b171f74f31dd6b6db
 Description: AutoScroll scroll behavior tweak for RootHide.
 Author: Tsangbaby
 Name: AutoScroll
+
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: ./debs/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64e.deb
+Size: 168092
+MD5sum: d1aef43678d2c11c5822247dbe20ea9f
+SHA1: d8b767493f66fdb00094b4897a5812af284c0c79
+SHA256: 6d82fee10be5692d0e556d88cd04913e55d05f32061399db84f49b241e5844c9
+Section: Tweaks
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
 
 Package: com.tsangbaby.merrychristmas
 Version: 0.6.2
